@@ -1,0 +1,23 @@
+{
+  "name": "tidytext-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI writing assistant for Chrome: grammar, spelling, clarity and tone checks powered by Claude (English + Mongolian).",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types test/*.test.ts",
+    "e2e": "npm run build && node test/e2e.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.6.0"
+  }
+}
